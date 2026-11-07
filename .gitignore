@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.save
+.DS_Store
+.venv/
+venv/
+historial_analisis.csv
+.streamlit/secrets.toml
+.env
